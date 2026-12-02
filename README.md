@@ -60,8 +60,7 @@ Static local variables remember the pattern, level, and game status.
 
 ## Tinkercad Simulation
 
-![Tinkercad circuit](tinkercad.png)
-
+![Tinkercad circuit](Screenshot%202026-12-01%20180611.png)
 ## Hardware Circuit
 
 ![Hardware circuit](hardware.jpg)
